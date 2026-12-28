@@ -1,11 +1,140 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>htc</title>
-</head>
-<body>
-  nev 
-</body>
-</html>
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plutus: tüm linklerin tek sayfada</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐉</text></svg>">
+<style>
+html{background:#0c0508}
+body{margin:0;color:#f7ecee;font:17px/1.55 "Outfit","Segoe UI",system-ui,sans-serif;overflow-x:hidden;background:radial-gradient(ellipse 900px 500px at 50% 0,#5a0b1c,transparent)}
+.w{max-width:1100px;margin:auto;padding:20px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#170a0f;border:1px solid #3d141f;border-radius:99px;padding:10px 12px 10px 28px;font-weight:700;font-size:1.3rem}
+a.b{display:inline-block;text-decoration:none;font-size:1rem;font-weight:600;padding:12px 26px;border-radius:14px;background:#e0183c;color:#fff;box-shadow:0 0 32px #e0183c88}
+a.i{background:#1f0c13;color:#f7ecee;box-shadow:none;border:1px solid #56202d}
+a.b:hover{filter:brightness(1.15)}
+.ust{text-align:center;padding:72px 0 40px}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;margin:0 0 14px}
+.ust p{color:#cdb3b9;margin:0 0 28px}
+.sahne{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:28px;perspective:1100px;margin:24px 0 72px}
+.kart{width:240px;box-sizing:border-box;background:#170a0f;border:1px solid #a3162f;border-radius:22px;padding:24px;text-align:center;box-shadow:0 30px 60px #0009;transform:rotateX(14deg) rotateY(14deg)}
+.kart:nth-child(2){transform:translateY(28px) rotateX(10deg)}
+.kart:nth-child(3){transform:rotateX(14deg) rotateY(-14deg)}
+.kart i{display:block;width:76px;height:76px;margin:auto;border-radius:50%;background:linear-gradient(135deg,#e0183c,#3a0010)}
+.kart span{display:block;margin-top:10px;padding:10px;border-radius:10px;background:#2a0f18}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+dl div{background:#170a0f;border:1px solid #3d141f;border-radius:18px;padding:22px}
+dt{font-weight:700;font-size:1.2rem}dd{margin:6px 0 0;color:#cdb3b9}
+h1,nav>span{font-family:"Pirata One",serif;font-weight:400;text-shadow:0 0 24px #e0183c}
+h1{font-size:clamp(3rem,9vw,6rem)}
+.ay{width:110px;height:110px;margin:0 auto 20px;border-radius:50%;background:#f3e3d3;box-shadow:0 0 60px #e0183c,inset -18px -12px 0 #d9c3b0}
+.ucan{position:fixed;pointer-events:none;z-index:2}
+.yarasa{left:-60px;animation:uc 14s linear infinite}
+.kar{top:-20px;color:#fff;animation:yag linear infinite}
+@keyframes uc{25%{transform:translate(28vw,40px)}50%{transform:translate(55vw,-30px)}75%{transform:translate(80vw,35px)}100%{transform:translate(115vw,0)}}
+@keyframes yag{to{transform:translate(40px,110vh)}}
+@media(prefers-reduced-motion:reduce){.ucan{display:none}}
+.ay{animation:nabiz 4s ease-in-out infinite}
+.ust h1{animation:gir 1s both,parla 3s 1s ease-in-out infinite}
+.ust p{animation:gir 1s .3s both}
+.ust a{animation:gir 1s .6s both}
+.kart{animation:suz 5s ease-in-out infinite}
+.kart:nth-child(2){animation-delay:-1.7s}.kart:nth-child(3){animation-delay:-3.4s}
+.kart i{animation:don 6s linear infinite}
+dl div{transition:transform .25s,border-color .25s}
+dl div:hover{transform:translateY(-8px);border-color:#e0183c}
+@keyframes nabiz{50%{transform:scale(1.08);box-shadow:0 0 110px #e0183c,inset -18px -12px 0 #d9c3b0}}
+@keyframes gir{from{opacity:0;transform:translateY(30px)}}
+@keyframes parla{50%{text-shadow:0 0 48px #ff2a52,0 0 12px #ff2a52}}
+@keyframes suz{50%{translate:0 -18px}}
+@keyframes don{to{rotate:360deg}}
+.logo{display:inline-block;font-size:1.6em;vertical-align:middle;filter:drop-shadow(0 0 10px #e0183c);animation:suz 3s ease-in-out infinite}
+.yarasa{fill:#000;filter:drop-shadow(0 0 5px #ff2a52)}
+.k{transform-origin:46px 26px;animation:cirp .35s ease-in-out infinite alternate}
+.k.s{transform-origin:54px 26px;animation-name:cirp2}
+@keyframes cirp{from{transform:rotate(22deg) scaleY(1)}to{transform:rotate(-20deg) scaleY(.8)}}
+@keyframes cirp2{from{transform:rotate(-22deg) scaleY(1)}to{transform:rotate(20deg) scaleY(.8)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Pirata+One&display=swap" rel="stylesheet"></head><body><div class="w">
+<nav><span><b class="logo" aria-hidden="true">🐉</b> Plutus</span><div class="menu"><a href="#ozellik">Özellikler</a><a href="#nasil">Nasıl çalışır</a><a href="#sss">Sık sorulanlar</a></div><a class="b" href="giris.html">Giriş yap</a></nav>
+<div class="ust"><div class="yanlar" aria-hidden="true"><div class="cip c1"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/discord.svg" alt="" width="22" height="22"><div><b>Discord</b><small>Sunucunu paylaş</small></div></div><div class="cip c2"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/spotify.svg" alt="" width="22" height="22"><div><b>Profil müziği</b><small>Sayfanda çalsın</small></div></div><div class="cip c3"><span>🎬</span><div><b>Arka plan videosu</b><small>Kendi sahnen</small></div></div><div class="cip c4"><span>🏅</span><div><b>Rozetler</b><small>Armanı sergile</small></div></div></div><div class="ay" aria-hidden="true"></div><h1>Geceye izini bırak.</h1>
+<p>Linklerin, müziğin ve rozetlerin kendine ait bir adreste.</p>
+<a class="b" href="kayit.html">Ücretsiz üye ol</a> <a class="b i" href="#ozellik">Özellikleri gör</a></div>
+<div class="sahne" aria-label="Örnek profiller"><div class="kart"><i></i><h3>oyuncu</h3><small>Yayıncı</small><span>Twitch</span><span>Discord</span></div><div class="kart"><i></i><h3>ornek</h3><small>Müzisyen</small><span>Spotify</span><span>YouTube</span><span>Instagram</span></div><div class="kart"><i></i><h3>cizer</h3><small>İllüstratör</small><span>Portfolyo</span><span>X</span></div></div>
+<dl id="ozellik">
+<div><dt>Linklerin</dt><dd>Hepsini sırayla ekle, istediğin zaman değiştir.</dd></div>
+<div><dt>Kendi tarzın</dt><dd>Profil fotoğrafı, arka plan videosu ve müzik ekle.</dd></div>
+<div><dt>Rozetler</dt><dd>Kazandığın rozetleri göster ya da gizle.</dd></div>
+</dl>
+<section id="nasil"><h2>Nasıl çalışır?</h2><ol>
+<li><b>Üye ol</b>E-posta ve şifrenle hesabını aç.</li>
+<li><b>Sayfanı süsle</b>Fotoğraf, video, müzik ve linklerini ekle.</li>
+<li><b>Paylaş</b>Kısa adresini biyografine koy.</li></ol></section>
+<section id="sss"><h2>Sık sorulanlar</h2>
+<details><summary>Ücretli mi?</summary><p>Üyelik ücretsiz.</p></details>
+<details><summary>Arka plana video koyabilir miyim?</summary><p>Evet, MP4 veya WEBM yükleyebilirsin. En fazla 50 MB.</p></details>
+<details><summary>Sayfamın adresi ne olacak?</summary><p>Site adresinin sonuna kullanıcı adın gelir.</p></details>
+<details><summary>Rozetleri nasıl alırım?</summary><p>Rozetler site yönetimi tarafından verilir. Panelden gösterip gizleyebilirsin.</p></details></section>
+<footer><span>© Plutus · <a href="sartlar.html" style="color:inherit">Koşullar ve gizlilik</a></span><button type="button" onclick="document.getElementById('pencere').showModal()">⚑ Şikâyet et</button></footer>
+<dialog id="pencere" aria-labelledby="s_baslik"><form id="sikayet">
+<button type="button" class="kapat" aria-label="Kapat" onclick="this.closest('dialog').close()">✕</button>
+<h2 id="s_baslik">Bir sorun bildir</h2><p>Kurallara uymayan bir sayfa mı gördün?</p>
+<label>Kullanıcı adı<input id="s_ad" required pattern="[A-Za-z0-9_]{3,20}" placeholder="ornek_kullanici"></label>
+<label>Ne oldu?<textarea id="s_neden" rows="4" required minlength="5" maxlength="500" placeholder="Kısaca anlat"></textarea></label>
+<button class="gonder">Gönder</button><p id="s_not" role="status"></p></form></dialog>
+<style>
+footer{display:flex;justify-content:space-between;align-items:center;margin-top:56px;padding:20px 4px;border-top:1px solid #3d141f;color:#8f7378;font-size:.9rem}
+footer button{background:none;border:0;color:#cdb3b9;font:inherit;cursor:pointer}
+footer button:hover{color:#ff5a78}
+#pencere{width:min(400px,calc(100vw - 32px));box-sizing:border-box;padding:28px;border:1px solid #6b1426;border-radius:24px;background:linear-gradient(#24090f,#12070a 40%);color:#f7ecee;box-shadow:0 30px 80px #000c,0 0 60px #e0183c44}
+#pencere::backdrop{background:#05020399;backdrop-filter:blur(8px)}
+#pencere[open]{animation:gir .3s both}
+#pencere h2{margin:0;font:400 2rem "Pirata One",serif}
+#pencere p{margin:4px 0 18px;color:#cdb3b9;font-size:.95rem}
+#pencere label{display:block;margin-bottom:14px;font-size:.85rem;font-weight:600}
+#pencere input,#pencere textarea{display:block;box-sizing:border-box;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid #3d141f;background:#0c0508;color:inherit;font:inherit;font-weight:400;resize:none}
+#pencere input:focus,#pencere textarea:focus{outline:2px solid #e0183c;border-color:transparent}
+#pencere .gonder{width:100%;padding:13px;border:0;border-radius:12px;background:#e0183c;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+#pencere .kapat{float:right;background:none;border:0;color:#cdb3b9;font-size:1.1rem;cursor:pointer}
+#pencere #s_not{margin:12px 0 0;text-align:center}
+</style>
+<script>
+document.getElementById("sikayet").onsubmit=async e=>{
+  e.preventDefault();
+  const f=e.target, not=document.getElementById("s_not");
+  try{
+    const r=await fetch("https://osmzskifwtjidlrpsnnv.supabase.co/rest/v1/sikayetler",{method:"POST",
+      headers:{apikey:"sb_publishable_qklBTWiOg72AO3itt-r9jQ_teDtxriD","Content-Type":"application/json",Prefer:"return=minimal"},
+      body:JSON.stringify({username:document.getElementById("s_ad").value.toLowerCase(),neden:document.getElementById("s_neden").value.trim()})});
+    not.textContent=r.ok?"Şikâyetin alındı.":r.status===409?"Bu kullanıcı adında bir sayfa yok.":"Gönderilemedi, tekrar dene.";
+    if(r.ok)f.reset();
+  }catch{not.textContent="Bağlantı hatası, tekrar dene."}
+};
+</script>
+</div>
+<script>
+// eski profil ve şifre sıfırlama bağlantıları panele gitsin
+if(/[?&]u=/.test(location.search)||location.hash.includes("access_token"))location.replace("panel.html"+location.search+location.hash);
+</script><script>
+function ucan(sinif,yazi,stil){const e=document.createElement("div");e.className="ucan "+sinif;e.textContent=yazi;e.ariaHidden="true";Object.assign(e.style,stil);document.body.append(e)}
+for(let i=0;i<60;i++)ucan("kar","❄",{left:Math.random()*100+"vw",fontSize:8+Math.random()*12+"px",opacity:.3+Math.random()*.6,animationDuration:7+Math.random()*9+"s",animationDelay:-Math.random()*16+"s"});
+[12,34,70].forEach((y,i)=>ucan("yarasa","",{top:y+"vh",width:46+i*18+"px",animationDelay:-i*5+"s"}));
+document.querySelectorAll(".yarasa").forEach(e=>e.innerHTML=`<svg viewBox="0 0 100 50" width="100%"><path class="k" d="M46 22C36 4 18 4 2 14Q14 16 14 28Q24 22 29 33Q37 27 46 34Z"/><path class="k s" d="M54 22C64 4 82 4 98 14Q86 16 86 28Q76 22 71 33Q63 27 54 34Z"/><path d="M45 18L44 10L49 15H51L56 10L55 18Q59 28 50 40Q41 28 45 18Z"/></svg>`);
+</script><style>
+html{scroll-behavior:smooth}
+.menu{display:flex;gap:26px;font-size:1rem;font-weight:600}
+.menu a{color:#cdb3b9;text-decoration:none}.menu a:hover{color:#ff5a78}
+.ust{position:relative}
+.cip{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;text-align:left;background:#170a0fdd;border:1px solid #6b1426;border-radius:18px;box-shadow:0 0 24px #e0183c33;animation:suz 5s ease-in-out infinite}
+.cip img{filter:invert(1)}.cip span{font-size:1.4rem}.cip small{display:block;color:#cdb3b9;font-size:.8rem}
+.c1{left:-30px;top:90px}.c2{left:10px;top:290px;animation-delay:-1.5s}
+.c3{right:-30px;top:120px;animation-delay:-3s}.c4{right:20px;top:320px;animation-delay:-4s}
+section{margin-top:72px}section h2{text-align:center;font:400 2.6rem "Pirata One",serif;text-shadow:0 0 24px #e0183c}
+ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding:0;list-style:none;counter-reset:a}
+ol li{counter-increment:a;background:#170a0f;border:1px solid #3d141f;border-radius:18px;padding:22px;color:#cdb3b9}
+ol li b{display:block;color:#f7ecee;font-size:1.2rem;margin-bottom:4px}
+ol li::before{content:counter(a);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#e0183c;color:#fff;font-weight:700;margin-bottom:12px}
+details{max-width:700px;margin:0 auto 12px;background:#170a0f;border:1px solid #3d141f;border-radius:14px;padding:14px 20px}
+summary{cursor:pointer;font-weight:600}details p{color:#cdb3b9;margin:10px 0 0}
+@media(max-width:1020px){.cip{display:none}}
+@media(max-width:720px){.menu{display:none}}
+</style></body></html>
